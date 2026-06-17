@@ -1,0 +1,29 @@
+[
+  {
+    "prompt": "generic",
+    "k_shot": 0,
+    "img_AUROC_global": 0.9574,
+    "img_AUROC_local": 0.8824,
+    "img_AUROC_fused": 0.9456,
+    "pix_AUROC_local": 0.8374,
+    "pix_AUROC_fused": 0.862
+  },
+  {
+    "prompt": "domain",
+    "k_shot": 0,
+    "img_AUROC_global": 0.9424,
+    "img_AUROC_local": 0.8296,
+    "img_AUROC_fused": 0.9534,
+    "pix_AUROC_local": 0.8602,
+    "pix_AUROC_fused": 0.905
+  },
+  {
+    "prompt": "domain",
+    "k_shot": 5,
+    "img_AUROC_global": 0.977,
+    "img_AUROC_local": 0.9874,
+    "img_AUROC_fused": 0.9886,
+    "pix_AUROC_local": 0.9602,
+    "pix_AUROC_fused": 0.9669
+  }
+]

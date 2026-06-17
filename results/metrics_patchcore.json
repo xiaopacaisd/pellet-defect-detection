@@ -1,0 +1,17 @@
+{
+  "model": "patchcore",
+  "image_size": [
+    256,
+    256
+  ],
+  "fit_seconds": 46.7,
+  "test_seconds": 56.1,
+  "metrics": [
+    {
+      "pixel_AUROC": 0.9532496333122253,
+      "pixel_F1Score": 0.7123439311981201,
+      "image_AUROC": 0.9756000638008118,
+      "image_F1Score": 0.9387755393981934
+    }
+  ]
+}

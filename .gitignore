@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.tmp
+# 大模型权重缓存(运行时自动下载)
+*.pt
+*.pth
+*.ckpt
+# 临时预览
+preview/
+*.pdf
+!docs/*.pdf

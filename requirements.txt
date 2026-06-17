@@ -1,0 +1,11 @@
+torch>=2.0
+torchvision
+anomalib==1.1.0
+open-clip-torch
+flask
+pillow
+opencv-python-headless
+numpy
+scikit-learn
+matplotlib
+requests

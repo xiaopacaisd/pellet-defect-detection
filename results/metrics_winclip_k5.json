@@ -1,0 +1,17 @@
+{
+  "model": "winclip_k5",
+  "image_size": [
+    256,
+    256
+  ],
+  "fit_seconds": 100.6,
+  "test_seconds": 115.1,
+  "metrics": [
+    {
+      "pixel_AUROC": 0.9486380815505981,
+      "pixel_F1Score": 0.5905011892318726,
+      "image_AUROC": 0.9764000177383423,
+      "image_F1Score": 0.9313725233078003
+    }
+  ]
+}

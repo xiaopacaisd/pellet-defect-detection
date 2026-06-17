@@ -1,0 +1,51 @@
+[
+  {
+    "category": "bottle",
+    "zs_img": 0.9937,
+    "zs_pix": 0.8572,
+    "fs_img": 0.9889,
+    "fs_pix": 0.9518
+  },
+  {
+    "category": "hazelnut",
+    "zs_img": 0.8836,
+    "zs_pix": 0.9573,
+    "fs_img": 0.9854,
+    "fs_pix": 0.987
+  },
+  {
+    "category": "capsule",
+    "zs_img": 0.6861,
+    "zs_pix": 0.8701,
+    "fs_img": 0.6765,
+    "fs_pix": 0.9476
+  },
+  {
+    "category": "grid",
+    "zs_img": 0.8889,
+    "zs_pix": 0.794,
+    "fs_img": 0.9799,
+    "fs_pix": 0.9521
+  },
+  {
+    "category": "wood",
+    "zs_img": 0.9772,
+    "zs_pix": 0.8508,
+    "fs_img": 0.9921,
+    "fs_pix": 0.9488
+  },
+  {
+    "category": "metal_nut",
+    "zs_img": 0.6373,
+    "zs_pix": 0.5152,
+    "fs_img": 0.9717,
+    "fs_pix": 0.8182
+  },
+  {
+    "category": "AVERAGE",
+    "zs_img": 0.8445,
+    "zs_pix": 0.8074,
+    "fs_img": 0.9324,
+    "fs_pix": 0.9343
+  }
+]

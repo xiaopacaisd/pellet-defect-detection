@@ -1,0 +1,51 @@
+[
+  {
+    "config": "全部缺陷词(基线)",
+    "img_AUROC": 0.9424,
+    "pix_AUROC": 0.905,
+    "d_img": 0.0,
+    "d_pix": 0.0
+  },
+  {
+    "config": "去除[裂纹crack]",
+    "img_AUROC": 0.927,
+    "pix_AUROC": 0.8982,
+    "d_img": -0.0154,
+    "d_pix": -0.0068
+  },
+  {
+    "config": "去除[缺角chip]",
+    "img_AUROC": 0.9592,
+    "pix_AUROC": 0.887,
+    "d_img": 0.0168,
+    "d_pix": -0.018
+  },
+  {
+    "config": "去除[划痕scratch]",
+    "img_AUROC": 0.9322,
+    "pix_AUROC": 0.8976,
+    "d_img": -0.0102,
+    "d_pix": -0.0074
+  },
+  {
+    "config": "去除[凹坑pit]",
+    "img_AUROC": 0.94,
+    "pix_AUROC": 0.9206,
+    "d_img": -0.0024,
+    "d_pix": 0.0156
+  },
+  {
+    "config": "去除[污染contam]",
+    "img_AUROC": 0.9432,
+    "pix_AUROC": 0.9042,
+    "d_img": 0.0008,
+    "d_pix": -0.0008
+  },
+  {
+    "config": "去除[泛化damage]",
+    "img_AUROC": 0.925,
+    "pix_AUROC": 0.9018,
+    "d_img": -0.0174,
+    "d_pix": -0.0032
+  }
+]

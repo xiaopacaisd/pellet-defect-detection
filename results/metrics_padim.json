@@ -1,0 +1,17 @@
+{
+  "model": "padim",
+  "image_size": [
+    256,
+    256
+  ],
+  "fit_seconds": 22.1,
+  "test_seconds": 56.7,
+  "metrics": [
+    {
+      "pixel_AUROC": 0.9511035680770874,
+      "pixel_F1Score": 0.6282139420509338,
+      "image_AUROC": 0.9787999987602234,
+      "image_F1Score": 0.9489796161651611
+    }
+  ]
+}
